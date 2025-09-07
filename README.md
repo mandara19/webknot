@@ -1,4 +1,4 @@
-# Campus Event Management Platform
+# webknot Campus Event Management Platform Developed and maintained by **Mandara A V**
 
 A comprehensive system for managing college events, student registrations, attendance tracking, and reporting. This platform provides both an admin portal for college staff and a student app interface for browsing and registering for events.
 
